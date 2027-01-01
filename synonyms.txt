@@ -1,0 +1,38 @@
+tv, television
+fridge, refrigerator
+couch, sofa
+sneaker, trainer, running shoe
+cell phone, cellphone, mobile phone, smartphone
+laptop, notebook computer
+earbud, earphone
+headphone, headset
+purse, handbag
+backpack, rucksack, bookbag
+trash can, garbage can, waste bin
+hoodie, hooded sweatshirt
+tshirt, t shirt, tee
+pants, trousers
+swimsuit, bathing suit, swimwear
+sunglasses, shades
+comforter, duvet
+drapes, curtain
+rug, carpet
+vacuum cleaner, vacuum, hoover
+flashlight, torch
+diaper, nappy
+stroller, pushchair
+faucet, tap
+wrench, spanner
+bike, bicycle
+usb stick, flash drive, thumb drive
+charger, power adapter
+xmas, christmas
+bday, birthday
+grey, gray
+colour, color
+jewellery, jewelry
+ps4, playstation 4
+ps5, playstation 5
+air conditioner, ac unit
+bluetooth speaker, wireless speaker
+kids, children
